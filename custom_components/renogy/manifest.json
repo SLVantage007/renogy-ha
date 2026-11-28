@@ -25,6 +25,9 @@
     },
     {
       "local_name": "BTRIC*"
+    },
+    {
+      "local_name": "RNGRCC*"
     }
   ],
   "codeowners": [
