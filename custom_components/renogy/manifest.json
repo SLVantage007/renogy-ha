@@ -31,7 +31,7 @@
     }
   ],
   "codeowners": [
-    "@IAmTheMitchell"
+    "@SLVantage007"
   ],
   "config_flow": true,
   "dependencies": [
