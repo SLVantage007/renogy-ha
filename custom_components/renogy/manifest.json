@@ -41,7 +41,7 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/SLVantage007/renogy-ha/issues",
   "requirements": [
-    "git+https://github.com"
+    "renogy-ble @ git+https://github.com"
   ],
   "version": "0.13.0-dev"
 }
