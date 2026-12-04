@@ -16,7 +16,7 @@ inverters, and Smart Shunt 300 devices advertise directly over BLE.
 
 Supported device families:
 
-- Renogy charge controllers using BT-1 or BT-2, including Rover and Wanderer
+- Renogy charge controllers using BT-1 or BT-2, including Rover, Wanderer and new Rover 2
 - Renogy DC-DC chargers using BT-1 or BT-2, including DCC and RBC model families
 - Renogy batteries using the legacy, Battery Pro, or RNGPRO protocol:
   - Legacy `BT-TH-*` names containing `BATT` or `BATTERY`
